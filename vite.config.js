@@ -11,6 +11,8 @@ export default defineConfig({
         privacy: fileURLToPath(new URL('./privacy.html', import.meta.url)),
         terms: fileURLToPath(new URL('./terms.html', import.meta.url)),
         gstrPrivacy: fileURLToPath(new URL('./gstr-downloader-privacy.html', import.meta.url)),
+        gstTerms: fileURLToPath(new URL('./gst-reconciliation-terms.html', import.meta.url)),
+        refundPolicy: fileURLToPath(new URL('./refund-policy.html', import.meta.url)),
       },
     },
   },

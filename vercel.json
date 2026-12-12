@@ -16,6 +16,14 @@
     {
       "source": "/gstr-downloader/privacy",
       "destination": "/gstr-downloader-privacy.html"
+    },
+    {
+      "source": "/gst-reconciliation/terms",
+      "destination": "/gst-reconciliation-terms.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/refund-policy.html"
     }
   ]
 }
