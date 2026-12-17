@@ -3,7 +3,7 @@ export const BRAND = {
   tagline: 'We build digital systems that scale.',
   sub: 'Tech for a brighter tomorrow',
   phone: '8050923559',
-  email: 'boltyardsindia@gmail.com',
+  email: 'founder@boltyards.com',
   address: '#243, 5th A Main, Gnanabharthi Layout, Kengeri S.T, Bengaluru - 560059',
 };
 

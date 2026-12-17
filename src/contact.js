@@ -6,7 +6,8 @@ initAnalytics();
 
 // Enquiries are emailed to the Bolt Yards inbox through FormSubmit (https://formsubmit.co).
 // The first ever submission asks the inbox owner to click an activation link.
-const ENDPOINT = `https://formsubmit.co/ajax/${BRAND.email}`;
+// FormSubmit is activated for this inbox (founder@boltyards.com forwards to it). Changing it needs a new activation.
+const ENDPOINT = 'https://formsubmit.co/ajax/boltyardsindia@gmail.com';
 
 const $ = (id) => document.getElementById(id);
 const form = $('contactForm');
